@@ -29,7 +29,7 @@ def search_pokemon():
     
     
     pokemon_info ={
-        'name':
+        'name':ss
         
         
     }
